@@ -13,8 +13,7 @@ public class Wood3 {
         this.rabbit = rabbit;
     }
 
-    @Override
-    public String toString() {
-        return ", на дереве заяц " + rabbit.toString();
+    public String getRulesByDeth() {
+        return " дуб стоит" + rabbit.getRulesByDeth();
     }
 }
